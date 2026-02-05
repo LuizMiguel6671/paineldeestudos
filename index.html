@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Estudos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard">
+    <div class="app">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-mark"></div>
+            </div>
+            <nav class="side-nav">
+                <button class="side-item active" data-page="videos">
+                    <span class="dot"></span>
+                    Vídeo aulas
+                    <small>Biblioteca</small>
+                </button>
+                <button class="side-item" data-page="aulas">
+                    <span class="dot"></span>
+                    Aulas
+                    <small>Disciplinas</small>
+                </button>
+            </nav>
+        </aside>
+
+        <main class="main">
+            <header class="topbar">
+                <div class="top-left">
+                    <div class="logo">
+                        <div class="logo-icon"></div>
+                        <span>midi</span>
+                    </div>
+                </div>
+                <div class="top-actions">
+                    <button class="icon-btn" aria-label="Configurações">
+                        <span class="icon">⚙</span>
+                    </button>
+                    <button class="icon-btn" aria-label="Notificações">
+                        <span class="icon">🔔</span>
+                    </button>
+                    <div class="user">
+                        <div class="user-ring"></div>
+                        <div class="user-avatar"></div>
+                    </div>
+                </div>
+            </header>
+
+            <section class="page" data-page="home" hidden>
+                <section class="welcome-row">
+                    <article class="welcome-card">
+                        <div class="welcome-avatar"></div>
+                        <div>
+                            <p class="muted">Olá, Pedro Assad! 👋</p>
+                            <h2>Seu painel está pronto</h2>
+                            <span class="sub">Último acesso: 04/02/2026</span>
+                        </div>
+                    </article>
+
+                    <article class="stat-card xp">
+                        <div class="xp-badge">3</div>
+                        <div class="xp-info">
+                            <p>Nível atual</p>
+                            <div class="xp-bar">
+                                <span style="width: 74%"></span>
+                            </div>
+                            <small>52 / 70 xp</small>
+                        </div>
+                        <div class="coin">🪙</div>
+                    </article>
+
+                    <article class="stat-card days">
+                        <div class="stat-icon">📘</div>
+                        <div>
+                            <h3>50</h3>
+                            <p>dias estudados<br>na plataforma</p>
+                        </div>
+                    </article>
+
+                    <article class="stat-card mode">
+                        <div class="mode-pill">R</div>
+                        <div>
+                            <p>Modo de estudo</p>
+                            <h3>Regular</h3>
+                        </div>
+                    </article>
+                </section>
+
+                <section class="dash-card">
+                    <div class="dash-header">
+                        <div class="tabs">
+                            <button class="tab active">Hoje</button>
+                            <button class="tab">Semana</button>
+                            <button class="tab">Jornada</button>
+                            <button class="tab">Ranking & Conquistas</button>
+                        </div>
+                        <div class="dash-actions">
+                            <button class="ghost">Exportar</button>
+                        </div>
+                    </div>
+
+                    <div class="dash-grid">
+                        <div class="left-col">
+                            <article class="progress-card">
+                                <div class="card-title">
+                                    <span>XP Diário</span>
+                                    <small>Hoje</small>
+                                </div>
+                                <div class="progress-ring" style="--p: 3">
+                                    <div class="ring-inner">
+                                        <span>3%</span>
+                                        <small>10 / 300</small>
+                                    </div>
+                                </div>
+                                <p class="muted">Sua XP hoje</p>
+                            </article>
+
+                            <article class="cta-card">
+                                <h3>Hora de começar!</h3>
+                                <p>Faltam <strong>290 XP</strong> para bater sua meta diária.</p>
+                                <button class="primary">Iniciar sessão</button>
+                            </article>
+                        </div>
+
+                        <div class="mid-col">
+                            <article class="tasks">
+                                <div class="card-title">
+                                    <span>Tarefas do dia</span>
+                                    <small>Seu mapa</small>
+                                </div>
+                                <div class="empty">
+                                    <div class="empty-icon">i</div>
+                                    <p>Ainda não há tarefas definidas no seu mapa de progresso competitivo.</p>
+                                    <button class="outline">Criar tarefas</button>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="right-col">
+                            <article class="mini-card">
+                                <p>Aulas concluídas</p>
+                                <h3>0</h3>
+                                <span class="pill">Aulas: 0 de 2 concluídas</span>
+                            </article>
+                            <article class="mini-card">
+                                <p>Questões respondidas</p>
+                                <h3>0</h3>
+                                <span class="pill warn">Questões: 0 de 60 respostas únicas hoje</span>
+                            </article>
+                            <article class="mini-card">
+                                <p>Sessões de foco</p>
+                                <h3>00:00h</h3>
+                                <span class="pill cool">+2 sessões para bater meta</span>
+                            </article>
+                            <article class="mini-card highlight">
+                                <p>Meta bônus</p>
+                                <h3>1h</h3>
+                                <span class="pill">A partir de 1h de foco você começa a turbinar seu XP</span>
+                            </article>
+                        </div>
+                    </div>
+                </section>
+            </section>
+
+            <section class="page" data-page="aulas" hidden>
+                <section class="disciplines-header">
+                    <div class="disciplines-icon"></div>
+                    <div>
+                        <h2>Disciplinas</h2>
+                        <p class="muted">Todo o nosso conteúdo em um só lugar.</p>
+                    </div>
+                </section>
+
+                <section class="hero-banner">
+                    <div class="banner-content">
+                        <h3>Comece Aqui</h3>
+                        <p>Assistir ao Comece Aqui é obrigatório: o primeiro passo rumo à sua aprovação.</p>
+                        <button class="banner-btn">Começar agora</button>
+                    </div>
+                    <div class="banner-art">
+                        <div class="button-plate"></div>
+                        <div class="button-top"></div>
+                        <div class="spark s1"></div>
+                        <div class="spark s2"></div>
+                        <div class="spark s3"></div>
+                        <div class="spark s4"></div>
+                    </div>
+                </section>
+
+                <section class="subjects">
+                    <div class="subjects-header">
+                        <h3>Matérias</h3>
+                        <button class="ghost">Ver todas</button>
+                    </div>
+                    <div class="subject-tabs">
+                        <button class="subject-tab active" data-subject="matematica">Matemática</button>
+                        <button class="subject-tab" data-subject="fisica">Física</button>
+                        <button class="subject-tab" data-subject="quimica">Química</button>
+                        <button class="subject-tab" data-subject="biologia">Biologia</button>
+                        <button class="subject-tab" data-subject="linguagens">Linguagens</button>
+                        <button class="subject-tab" data-subject="historia">História</button>
+                        <button class="subject-tab" data-subject="geografia">Geografia</button>
+                        <button class="subject-tab" data-subject="filosofia">Filosofia</button>
+                        <button class="subject-tab" data-subject="sociologia">Sociologia</button>
+                    </div>
+                    <div class="subject-grid" data-subject-grid></div>
+                </section>
+            </section>
+
+            <section class="page" data-page="videos">
+                <section class="disciplines-header">
+                    <div class="disciplines-icon"></div>
+                    <div>
+                        <h2>Vídeo aulas</h2>
+                        <p class="muted">Carregue vídeos do seu PC e organize por matéria.</p>
+                    </div>
+                </section>
+
+                <section class="video-panel">
+                    <div class="video-note">
+                        <h3>Pasta local</h3>
+                        <p>Selecione vídeos da pasta:</p>
+                        <code>C:\Users\luizm\OneDrive\Área de Trabalho\video aulas</code>
+                    </div>
+
+                    <div class="video-grid">
+                        <article class="video-card">
+                            <h4>Biologia</h4>
+                            <p class="muted">4 vídeos</p>
+                            <input class="video-input" type="file" accept="video/*" multiple data-subject="biologia">
+                            <button class="subject-btn video-btn" data-trigger="biologia">Adicionar vídeos</button>
+                            <ul class="video-list" data-list="biologia"></ul>
+                        </article>
+
+                        <article class="video-card">
+                            <h4>Matemática</h4>
+                            <p class="muted">10 vídeos</p>
+                            <input class="video-input" type="file" accept="video/*" multiple data-subject="matematica">
+                            <button class="subject-btn video-btn" data-trigger="matematica">Adicionar vídeos</button>
+                            <ul class="video-list" data-list="matematica"></ul>
+                        </article>
+
+                        <article class="video-card">
+                            <h4>Redação</h4>
+                            <p class="muted">3 vídeos</p>
+                            <input class="video-input" type="file" accept="video/*" multiple data-subject="redacao">
+                            <button class="subject-btn video-btn" data-trigger="redacao">Adicionar vídeos</button>
+                            <ul class="video-list" data-list="redacao"></ul>
+                        </article>
+                    </div>
+                </section>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
